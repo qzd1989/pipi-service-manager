@@ -1,0 +1,21 @@
+launchAtLogin = false
+services = []
+# [[services]]
+# id = "flux-1235"
+# name = "Flux 1235"
+# autoStart = true
+# startCommand = """
+# cd /Users/kiwi/Documents/Code/n8n-flux
+
+# HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 \
+# nohup ./.venv/bin/python main.py --host 0.0.0.0 --port 1235 \
+# > /tmp/flux1235.log 2>&1 &
+
+# echo $! > /tmp/flux1235.pid
+# """
+# stopCommand = """
+# echo 1 && kill "$(cat /tmp/flux1235.pid)" && rm -f /tmp/flux1235.pid
+# """
+# checkCommand = """
+# if [ -f /tmp/flux1235.pid ] && kill -0 "$(cat /tmp/flux1235.pid)" 2>/dev/null; then echo 1; else echo 0; fi
+# """
